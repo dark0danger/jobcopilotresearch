@@ -1,0 +1,10 @@
+[
+  {"id": "n1", "title": "Northwind Labs company page", "url": "samples/notes.json#n1",
+   "text": "Northwind Labs builds computer vision and search models for logistics customers. About 200 people. Engineering teams ship models behind FastAPI services running on Kubernetes."},
+  {"id": "n2", "title": "Northwind Labs interview write-up", "url": "samples/notes.json#n2",
+   "text": "The ML Engineer loop has a recruiter call, a coding round in Python, a system design round on model serving, and a final round with the hiring manager."},
+  {"id": "n3", "title": "Northwind Labs engineering blog", "url": "samples/notes.json#n3",
+   "text": "The team moved image models from batch jobs to a serving layer with Docker and Kubernetes, and cut latency by caching embeddings."},
+  {"id": "n4", "title": "Salary survey, ML engineers", "url": "samples/notes.json#n4",
+   "text": "Mid level ML engineers in logistics tech report offers that vary a lot by city. Remote roles often pay by the hiring country's band."}
+]
